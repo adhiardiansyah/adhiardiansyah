@@ -1,12 +1,12 @@
-### Good afternoon 👋
+### Good morning ☀️
 ## Hello, my name is Adhi Ardiansyah 👋
 
 - 💻 I'm interested in software development.
 - ✉️ Contact me on adhiardiansyah23@gmail.com!
 
 ### Quote of the day:
-<em>&quot;One of the oldest human needs is having someone to wonder where you are when you don't come home at night.&quot;</em> <br>
-— Margaret Mead
+<em>&quot;The only way to do great work is to love what you do.&quot;</em> <br>
+— Steve Jobs
 
 ### Connect with me:
 

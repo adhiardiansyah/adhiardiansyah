@@ -1,12 +1,12 @@
-### Good night 😴
+### Good evening ☕
 ## Hello, my name is Adhi Ardiansyah 👋
 
 - 💻 I'm interested in software development.
 - ✉️ Contact me on adhiardiansyah23@gmail.com!
 
 ### Quote of the day:
-<em>&quot;Sleep well, always say thanks for yourself.&quot;</em> <br>
-— Adhi
+<em>&quot;He who hesitates is a damned fool.&quot;</em> <br>
+— Mae West
 
 ### Connect with me:
 

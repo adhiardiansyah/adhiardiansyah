@@ -1,12 +1,12 @@
-### Good morning ☀️
+### Good evening ☕
 ## Hello, my name is Adhi Ardiansyah 👋
 
 - 💻 I'm interested in software development.
 - ✉️ Contact me on adhiardiansyah23@gmail.com!
 
 ### Quote of the day:
-<em>&quot;Every morning is a new arrival.&quot;</em> <br>
-— Rumi
+<em>&quot;Write to help yourself, publish to help others.&quot;</em> <br>
+— Jack Butcher
 
 ### Connect with me:
 
